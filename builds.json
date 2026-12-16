@@ -1,0 +1,129 @@
+{
+  "built": "2026-12-16T21:05:27.413Z",
+  "commit": "0418c81a",
+  "app": {
+    "commit": "0418c81a",
+    "key": "0418c81a",
+    "date": "2026-12-16T16:04:48-05:00",
+    "title": "Playmatic: the update log's entry for this deploy (automatic)",
+    "deployTag": "deploy-2026-12-13-2221",
+    "changed": true
+  },
+  "games": {
+    "switchyard": {
+      "commit": "66390b47",
+      "key": "6f848dea",
+      "date": "2026-11-15T17:22:04-05:00",
+      "title": "Switchyard tests: 'a round nobody touches is lost…' gets a 300 s timeout; with seven packages testing at once it hit 120 s and failed the 11:42 and 12:06 auto-deploys (mail defense 1450, until the switchyard13 loop's own fix lands)",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "cookie-defense": {
+      "commit": "745f773d",
+      "key": "6f848dea",
+      "date": "2026-11-15T18:38:54-05:00",
+      "title": "Cookie Defense, the kitchen's magnifying glass (Jonny via mail 1825: 'a circle with a green dot … it needs a handle'): redrawn as one anyone names at a glance (a thick dark rim, a long warm handle at an angle with a brass ferrule, a white glint that keeps to the lamp's side, no stand: it floats over its shadow; a gold rim at power-up 2 instead of the inner lens that was the 'dot'); its card centered and bigger. A bug it kills burns away in about 0.9 s: a sun spot, dark smoke, a flickering cartoon flame, charring and shrinking into a puff of ash (its bucks wait for the ash); a bug it only hurts smokes; reduced motion: a short grey puff. The glass sends its own sun spot. Blind reads at 390x844: 'magnifying glass', sure, on the board and the card; 60 fps at 4x throttle",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "coaster-park": {
+      "commit": "076318c5",
+      "key": "6f848dea",
+      "date": "2026-11-15T10:05:39-05:00",
+      "title": "CrazyGames research notes (docs/research/crazygames-notes.md): tycoon games' first minute against Toy Coaster Park's; coaster loop backlog",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "topple-trail": {
+      "commit": "f2b1e2e0",
+      "key": "6f848dea",
+      "date": "2026-11-15T09:35:55-05:00",
+      "title": "Topple Trail: the painted atlas is kept between puzzles, halving the held frame when one starts",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "rug-rally": {
+      "commit": "09e84367",
+      "key": "6f848dea",
+      "date": "2026-11-15T08:34:00-05:00",
+      "title": "Rug Rally: a new player's menu shows no goals until a first run is driven",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "studio": {
+      "commit": "330596bb",
+      "key": "6f848dea",
+      "date": "2026-11-13T20:19:15-05:00",
+      "title": "Playmat Studio: handoff notes after the polish (Undo, tags and arrows, landmark info, the hand's two later lessons)",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "party": {
+      "commit": "5db98568",
+      "key": "6f848dea",
+      "date": "2026-11-15T11:11:07-05:00",
+      "title": "Party: backlog: ready to merge into main with no conflicts",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    },
+    "switchyard-13": {
+      "commit": "66390b47",
+      "key": "6f848dea",
+      "date": "2026-11-15T17:22:04-05:00",
+      "title": "Switchyard tests: 'a round nobody touches is lost…' gets a 300 s timeout; with seven packages testing at once it hit 120 s and failed the 11:42 and 12:06 auto-deploys (mail defense 1450, until the switchyard13 loop's own fix lands)",
+      "deployTag": "deploy-2026-12-13-2221",
+      "changed": true
+    }
+  },
+  "extras": [
+    {
+      "id": "switchyard-slice",
+      "name": "Switchyard v2: the new rules, part A",
+      "commit": "3868cab6",
+      "date": "2026-12-16T13:36:00-05:00",
+      "title": "The new rules on six maps, part A: starts sooner, a Loading the map screen, the music carries on (switchyard-slice-2026-12-16-3868cab6.zip)",
+      "published": "2026-12-16T21:02:53.916Z",
+      "test": {
+        "game": "Switchyard",
+        "tag": "Newest",
+        "label": "test build, part A: the new rules on six maps",
+        "new": "Six maps of the new ladder (two painted, the looks not yet picked); trains in pairs, tunnel twists; starts sooner, 'Loading the map', music carries on",
+        "judged": "passed its independent check Dec 16",
+        "follows": "07aec286",
+        "note": "Saves of its own: the 07aec286 build below keeps yours"
+      }
+    },
+    {
+      "id": "switchyard-v2",
+      "name": "Switchyard v2: test build",
+      "commit": "07aec286",
+      "date": "2026-12-13T19:10:00-05:00",
+      "title": "The test build: the Valley's 20 new maps, play twists, plain box corners (switchyard-basic-2026-12-13-07aec286.zip)",
+      "published": "2026-12-14T03:12:02Z",
+      "test": {
+        "game": "Switchyard",
+        "tag": "For CrazyGames",
+        "label": "test build: the Valley's 20 maps",
+        "new": "The Valley's 20 new maps, play twists, Henge Tunnel's softer pond and plain box corners",
+        "follows": "015b8e74",
+        "note": "The build being tested for CrazyGames"
+      }
+    },
+    {
+      "id": "switchyard-crazygames",
+      "name": "Switchyard: CrazyGames version (what we'll resubmit)",
+      "commit": "933325d",
+      "date": "2026-11-12T18:32:00-05:00",
+      "title": "The exact build to resubmit to CrazyGames (switchyard-basic-2026-11-12-933325d.zip)"
+    },
+    {
+      "id": "happy-hydro",
+      "name": "Happy Hydro grow game (client prototype)",
+      "commit": "dist 10:34",
+      "date": "2026-11-15T11:15:00-05:00",
+      "title": "Grow Room by Happy Hydro: the client's built files (demo.html, the age question answered), from ~/Documents/Happy Hydro App/game/dist",
+      "open": "demo.html",
+      "tag": "Client"
+    }
+  ]
+}
